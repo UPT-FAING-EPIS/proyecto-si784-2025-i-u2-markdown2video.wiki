@@ -5,8 +5,7 @@
 
 ---
 
-# PROYECTO
-## Convertidor Automático de Markdown a Video Interactivo “Markdown2Video”
+# PROYECTO: Convertidor Automático de Markdown a Video Interactivo “Markdown2Video”
 
 <br>
 
